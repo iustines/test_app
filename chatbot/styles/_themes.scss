@@ -1,0 +1,17 @@
+@use 'variables' as *;
+
+:root {
+  --bg-color: #{$color-bg-light};
+  --text-color: #{$color-text-light};
+  --primary-color: #{$color-primary};
+  --primary-hover: #{$color-primary-hover};
+  --border-color: #{$color-border-light};
+  --surface-color: #{$color-surface-light};
+}
+
+[data-theme='dark'] {
+  --bg-color: #{$color-bg-dark};
+  --text-color: #{$color-text-dark};
+  --border-color: #{$color-border-dark};
+  --surface-color: #{$color-surface-dark};
+}
