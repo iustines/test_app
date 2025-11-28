@@ -1,0 +1,54 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.main {
+  @include flex-col;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: $spacing-8;
+  background-color: var(--bg-color);
+}
+
+.header {
+  @include flex-center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 64rem; // max-w-5xl
+  font-family: monospace;
+  font-size: 0.875rem; // text-sm
+  margin-bottom: $spacing-8;
+
+  @media (min-width: 1024px) {
+    display: flex;
+  }
+}
+
+.description {
+  position: fixed;
+  left: 0;
+  top: 0;
+  @include flex-center;
+  width: 100%;
+  border-bottom: 1px solid var(--border-color);
+  background: linear-gradient(to bottom, #e4e4e7, transparent);
+  padding-bottom: $spacing-6;
+  padding-top: $spacing-8;
+  backdrop-filter: blur(40px);
+
+  @media (min-width: 1024px) {
+    position: static;
+    width: auto;
+    border-radius: $radius-xl;
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-color);
+    padding: $spacing-4;
+  }
+}
+
+.footer {
+  margin-top: $spacing-8;
+  text-align: center;
+  color: #6b7280; // text-gray-500
+  font-size: 0.75rem; // text-xs
+}
